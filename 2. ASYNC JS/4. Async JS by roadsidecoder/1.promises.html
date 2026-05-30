@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // console.log("start");
+
+      // function importantAction(username){
+      //     setTimeout(()=>{
+      //         return `Subscribe to ${username}`
+      //     },1000);
+      // }
+
+      // const message = importantAction("Roadsidecoder");
+      // console.log(message);
+
+      // console.log("stop");
+
+      // console.log("start");
+
+      // function importantAction(username,cb){
+      //     setTimeout(()=>{
+      //         cb(`Subscribe to ${username}`);
+      //     },5000);
+      // }
+
+      // function likeTheVideo(video,cb){
+      //      setTimeout(()=>{
+      //         cb(`Like the ${video} video`);
+      //     },1000)
+      // }
+
+      // importantAction("Roadsidecoder",function(message){
+      //     console.log(message);
+      // });
+
+      // likeTheVideo("javscript Interview Questions",(action)=>{
+      //     console.log(action);
+      // })
+
+      // console.log("stop");
+
+      ///////////////////////////////////////////////////////////////////////////////////
+
+      // console.log("Start");
+
+      // let pr = new Promise((resolve,reject)=>{
+      //     let result = "succes";
+
+      //     setTimeout(()=>{
+      //         if(result == "succes"){
+      //             resolve()
+      //         }
+      //         else{
+      //             reject()
+      //         }
+      //     },2000)
+      // })
+      // pr.then((res)=>{
+      //     console.log("promise is resolved");
+      // }).catch((rej)=>{
+      //     console.log("promise is rejected");
+      // })
+
+      //console.log(pr);
+
+      ///////////////////////////////////////////////////////////////////////////////////////////////////////
+
+      // let prrr = new Promise((resolve,reject)=>{
+      //     setTimeout(()=>{
+      //         // resolve("hii mai to chal gaya guru");
+      //         reject("mere ko to ye le dooba.......")
+      //     },2000)
+      // })
+      // prrr.then((res,err)=>{
+      //     console.log("promise is resolved",res);
+      //     console.log("promise is rejected",err)
+      // })
+
+      /////////////////////////////////////////////////////////////////////////////////////////////////////
+
+      //   new Promise((resolve, reject) => {
+      //     setTimeout(() => resolve(1), 1000); /// first
+      //   })
+      //     .then((result) => {
+      //       console.log(result); /// second
+      //       return result * 2;
+      //     })
+      //     .catch((err) => {
+      //       console.log("there is error", err); // err
+      //     })
+      //     .then((result) => {
+      //       console.log(result); /// third  // 1
+      //       return result * 4;
+      //     })
+      //     .then((result) => {
+      //       console.log(result); /// fourth  // 4
+      //       return result * 8;
+      //     })
+      //     .catch((err) => {
+      //       console.log("second error", err);
+      //     });
+
+      ///////////////////////////////////////////////////////////////////////////////////////////////////
+
+      //   new Promise((resolve, reject) => {
+      //     setTimeout(() => resolve(1), 1000);
+      //   })
+      //     .then((result) => {
+      //       console.log("bhai mai poore 1 second baad chala", result);
+
+      //       return new Promise((chalega, NiChalega) => {
+      //         setTimeout(() => chalega(result * 2), 2000);
+      //       })
+      //         .then((result) => {
+      //           console.log("bhai mai chal gaya pooore 2 second baad", result);
+
+      //           return new Promise((chal, nichal) => {
+      //             setTimeout(() => chal(result * 3), 3000);
+      //           })
+      //             .then((result) => {
+      //               console.log("bhai mai poore 3 second baad chala", result);
+
+      //               return new Promise((resolve, reject) => {
+      //                 setTimeout(() => reject(result * 4), 4000);
+      //               })
+      //                 .then((result) => {
+      //                   console.log(
+      //                     "bhai mai poore 4 second baad chala ",
+      //                     result
+      //                   );
+      //                 })
+      //                 .catch((err) => {
+      //                   console.log("error 4", err);
+      //                 });
+      //             })
+      //             .catch((err) => {
+      //               console.log("error 3", err);
+      //             });
+      //         })
+      //         .catch((err) => {
+      //           console.log("error 2", err);
+      //         });
+      //     })
+      //     .catch((err) => {
+      //       console.log("error 1", err);
+      //     });
+
+      ///////////////////////////////////////////////////////////////////////////////////////
+
+      //   const asyncronoustask1 = new Promise((resolve, reject) => {
+      //     setTimeout(() => {
+      //       resolve("1st promise chal gyi re baba");
+      //     }, 3000);
+      //   });
+
+      //   let asyncronoustask2 = new Promise((resolve, reject) => {
+      //     setTimeout(() => reject("2nd promise reject ho gyi yrrr"), 1000);
+      //   });
+
+      //   asyncronoustask1
+      //     .then((res) => {
+      //       console.log(res);
+      //     })
+      //     .catch((err) => {
+      //       console.log(err);
+      //     });
+
+      //   asyncronoustask2
+      //     .then((succ) => {
+      //       console.log(succ);
+      //     })
+      //     .catch((bahg) => {
+      //       console.log(bahg);
+      //     });
+
+      ////////////////////////////////////////////////////////////////////////////
+
+      function asyncTask1() {
+        return new Promise((resolve, reject) => {
+          setTimeout(() => resolve("pehla chal gaya boss"), 4000);
+        });
+      }
+
+      function asyncTask2() {
+        return new Promise((chala, niChala) => {
+          setTimeout(() => niChala("ye chutiya tha yrr"), 2000);
+        });
+      }
+
+      asyncTask1().then((suc) => {
+        console.log("pehli promise fetch ho rahi hai");
+        console.log(suc);
+
+        asyncTask2().catch((err) => {
+          console.log("ab dusri promise chalegi jo ki rejected hai");
+          console.log(err);
+        });
+      });
+    </script>
+  </body>
+</html>

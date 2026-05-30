@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="first">First Div 
+        <div id="second">Second Div 
+            <div id="third">Third Div
+                <button id="btn">Hello</button>
+            </div>
+        </div>
+    </div>
+</body>
+  <script>
+    document.getElementById("first").addEventListener("click",()=>{
+        console.log("First Div is Run");
+    },true);
+
+    document.getElementById("second").addEventListener("click",()=>{
+        console.log("Second div is running now");
+    },true);
+
+    document.getElementById("third").addEventListener("click",()=>{
+        console.log("Third div is running now");
+    },true)
+
+    document.getElementById("btn").addEventListener("click",(e)=>{
+        console.log("Button is clicked Now");
+    })
+  </script>
+</html>
+
+<!-- Event Capturing :- in event capturing event is starts from the top(root) element 
+                   and propagates down to the target element. -->
+                   

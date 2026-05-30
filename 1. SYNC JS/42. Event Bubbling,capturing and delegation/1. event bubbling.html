@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div onclick='console.log("First div is called")'>
+        <div onclick='console.log("Second div is called")'>
+            <div onclick='console.log("Third div is called")'>
+                <button onclick='handlePrventBubbling(event)'>Hi</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+  function handlePrventBubbling(event){
+    console.log("Button is clicked");
+    event.stopPropagation();
+  }
+</script>
+</html>
+
+
+<!-- Event Bubbling :-  event bubbling is a process in which events start from the target 
+                   element and propogates upward to it's parent elements in the DOM.
+
+# => it's by default process in DOM
+
+# OR => Event bubbling means an event moves from target element to parent element.                   
+
+# Use cases :- 1. Event delegation (attach one listner to parents).
+               2. Improve performance by reducing multiple listener. -->

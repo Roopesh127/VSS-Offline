@@ -1,0 +1,55 @@
+<!-- Event Deligation :- Event delegation is a technique where instead of attaching event listener
+                    to multiple child elements, we attach a single listener to their 
+                    parent and handle event using event bubbling. -->
+
+
+<div id="parent">
+  <button>Button 1</button>
+  <button>Button 2</button>
+  <button>Button 3</button>
+  <button>Button 4</button>
+  <button>Button 5</button>
+  <button>Button 6</button>
+  <button>Button 7</button>
+  <button>Button 8</button>
+  <button>Button 9</button>
+  <button>Button 10</button>
+</div>
+
+// Separate listener for each button
+document.querySelector("#parent button:nth-child(1)").addEventListener("click", () => { console.log("Button 1 clicked"); });
+document.querySelector("#parent button:nth-child(2)").addEventListener("click", () => { console.log("Button 2 clicked"); });
+document.querySelector("#parent button:nth-child(3)").addEventListener("click", () => { console.log("Button 3 clicked"); });
+document.querySelector("#parent button:nth-child(4)").addEventListener("click", () => { console.log("Button 4 clicked"); });
+document.querySelector("#parent button:nth-child(5)").addEventListener("click", () => { console.log("Button 5 clicked"); });
+document.querySelector("#parent button:nth-child(6)").addEventListener("click", () => { console.log("Button 6 clicked"); });
+document.querySelector("#parent button:nth-child(7)").addEventListener("click", () => { console.log("Button 7 clicked"); });
+document.querySelector("#parent button:nth-child(8)").addEventListener("click", () => { console.log("Button 8 clicked"); });
+document.querySelector("#parent button:nth-child(9)").addEventListener("click", () => { console.log("Button 9 clicked"); });
+document.querySelector("#parent button:nth-child(10)").addEventListener("click", () => { console.log("Button 10 clicked"); });
+
+
+
+
+✅ Problem with this
+10 separate listeners → Performance degrade ho sakta hai
+Agar new button add karo, fir se listener manually lagana padega
+Code messy aur maintain karna mushkil
+
+
+
+
+document.getElementById("parent").addEventListener("click", (e) => {
+    if(e.target.tagName === "BUTTON"){
+        console.log(e.target.innerText + " clicked");
+    }
+});
+
+
+
+
+✅ Advantages:
+
+Sirf 1 listener → fast
+Dynamically add kiye buttons bhi automatically work karenge
+Clean aur short code

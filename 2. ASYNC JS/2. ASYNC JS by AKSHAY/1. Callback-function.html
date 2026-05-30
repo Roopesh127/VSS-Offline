@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //  ## Callback => Callback is a way where javascript give permission to use asynchronous task in javascript .
+
+      // ## Callback function is a function which is passed inside a another function as a argument. Which is executed inside another function.
+
+      //   console.log("Start");
+
+      //   setTimeout(() => {
+      //     console.log("We are in the setTimeout()");
+      //   }, 4000);
+
+      //   console.log("End");
+
+
+
+      // console.log("Namaste");
+      // setTimeout(()=>{
+      //   console.log("Async function")
+      // },0)
+      // console.log("javascript")
+
+
+      // const cart = ["Kurta","Pajama","shirt","T-shirt"]
+
+      // // const orderId = createOrder(Id);
+      // // proceedToPayment(orderId);
+
+      // createOrder(cart, function(){
+      //   proceedToPayment(orderID, function(){
+      //     sendingConfirmationToCustomer(paymentId, function printReciept(){
+      //       sendReciept(recieptId, function (){
+      //         generateInvoice(recieverecieptId, function(){
+      //           return invoiceAmount;
+      //         })
+      //       })
+      //     })
+      //   })
+      // })
+
+      
+      // const fetched = fetch("https://api.github.com/users/roopesh127");
+      // const data = fetched.then((data)=>data.json());
+      // const result = data.then((out)=>console.log(out))
+
+      // // console.log("data",data.then())
+
+
+      const url = "https://api.github.com/users/roopesh127";
+
+      const user = fetch(url);
+
+      user.then((data)=>{
+        console.log(data)
+      })
+
+      // console.log("User",user)
+
+
+
+    </script>
+  </body>
+</html>
