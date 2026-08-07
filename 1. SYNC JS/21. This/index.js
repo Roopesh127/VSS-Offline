@@ -10,7 +10,7 @@
 //     a:10,
 //     x:function(){
 //         console.log(this);
-//         // console.log(this.a);
+//         console.log(this.a);
 //     }
 // }
 // obj.x();
@@ -40,10 +40,10 @@
 // }
 // x.getData();
 
-let name = "sakhi";
+// let name = "sakhi";
 
-let obj = {
-    name : "roopesh",
-    getName : ()=> console.log(this.name)
-}
-obj.getName();
+// let obj = {
+//     name : "roopesh",
+//     getName : ()=> console.log(this.name)
+// }
+// obj.getName();

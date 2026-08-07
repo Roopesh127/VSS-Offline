@@ -11,7 +11,8 @@
 
       // function importantAction(username){
       //     setTimeout(()=>{
-      //         return `Subscribe to ${username}`
+      //         // return `Subscribe to ${username}`
+      //         console.log(username)
       //     },1000);
       // }
 
@@ -72,7 +73,7 @@
 
       // let prrr = new Promise((resolve,reject)=>{
       //     setTimeout(()=>{
-      //         // resolve("hii mai to chal gaya guru");
+      //         resolve("hii mai to chal gaya guru");
       //         reject("mere ko to ye le dooba.......")
       //     },2000)
       // })
@@ -83,27 +84,31 @@
 
       /////////////////////////////////////////////////////////////////////////////////////////////////////
 
-      //   new Promise((resolve, reject) => {
-      //     setTimeout(() => resolve(1), 1000); /// first
-      //   })
-      //     .then((result) => {
-      //       console.log(result); /// second
-      //       return result * 2;
-      //     })
-      //     .catch((err) => {
-      //       console.log("there is error", err); // err
-      //     })
-      //     .then((result) => {
-      //       console.log(result); /// third  // 1
-      //       return result * 4;
-      //     })
-      //     .then((result) => {
-      //       console.log(result); /// fourth  // 4
-      //       return result * 8;
-      //     })
-      //     .catch((err) => {
-      //       console.log("second error", err);
-      //     });
+        // new Promise((resolve, reject) => {
+        //   setTimeout(() => resolve(1), 1000); // first
+        // })
+        //   .then((result) => {
+        //     console.log(result); /// second
+        //     return result * 2;
+        //   })
+        //   .catch((err) => { 
+        //     console.log("there is error", err); // err
+        //   })
+        //   .then((result) => {
+        //     console.log(result); /// third  // 1
+        //     return result * 4;
+        //   })
+        //   .then((result) => {
+        //     console.log(result); /// fourth  // 4
+        //     return result * 8;
+        //   })
+        //   .catch((err) => {
+        //     console.log("second error", err);
+        //   });
+
+          //1
+          //2
+          //8
 
       ///////////////////////////////////////////////////////////////////////////////////////////////////
 
@@ -180,27 +185,27 @@
 
       ////////////////////////////////////////////////////////////////////////////
 
-      function asyncTask1() {
-        return new Promise((resolve, reject) => {
-          setTimeout(() => resolve("pehla chal gaya boss"), 4000);
-        });
-      }
+      // function asyncTask1() {
+      //   return new Promise((resolve, reject) => {
+      //     setTimeout(() => resolve("pehla chal gaya boss"), 4000);
+      //   });
+      // }
 
-      function asyncTask2() {
-        return new Promise((chala, niChala) => {
-          setTimeout(() => niChala("ye chutiya tha yrr"), 2000);
-        });
-      }
+      // function asyncTask2() {
+      //   return new Promise((chala, niChala) => {
+      //     setTimeout(() => niChala("ye chutiya tha yrr"), 2000);
+      //   });
+      // }
 
-      asyncTask1().then((suc) => {
-        console.log("pehli promise fetch ho rahi hai");
-        console.log(suc);
+      // asyncTask1().then((suc) => {
+      //   console.log("pehli promise fetch ho rahi hai");
+      //   console.log(suc);
 
-        asyncTask2().catch((err) => {
-          console.log("ab dusri promise chalegi jo ki rejected hai");
-          console.log(err);
-        });
-      });
+      //   asyncTask2().catch((err) => {
+      //     console.log("ab dusri promise chalegi jo ki rejected hai");
+      //     console.log(err);
+      //   });
+      // });
     </script>
   </body>
 </html>
