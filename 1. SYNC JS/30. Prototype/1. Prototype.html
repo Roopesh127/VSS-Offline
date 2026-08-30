@@ -8,6 +8,59 @@
   <body>
     <script>
 
+
+// By Akshay Saini 
+
+// let arr = ["Roopesh","Vishwakarma"];
+
+// let introObj = {
+//   // name :"Vishal",
+//   // city : "Indore",
+//   getIntro : function(){
+//     console.log(this.name + "from" + this.city )
+//   }
+// }
+
+
+// let studyObj = {
+//   school : "knpm",
+//   college : "KIIT",
+//   country :"India",
+//   city :"Kanada"
+// }
+
+// let hobbyObj = {
+//   hobby :"running",
+//   event :"Marathon",
+//   attempt :20,
+//   name : "Roopesh",
+//   city : "Jabalpur"
+// }
+
+
+// Object.setPrototypeOf(introObj,studyObj)
+// Object.setPrototypeOf(studyObj,hobbyObj);
+
+// Object.setPrototypeOf(hobbyObj,introObj)
+
+// console.log(Object.getPrototypeOf(hobbyObj)); // It will primarilly searching inside himself object after that it will go to prototype object(which we will conect).
+
+// console.log(hobbyObj.getIntro());
+
+
+Function.prototype.myMethod = function(){
+  console.log("Ab har Function ke andar ye property milni hi cahiye")
+}
+
+function funn(){
+
+}
+
+console.log(Function.__proto__)
+
+
+
+
 // Prototype is the blueprint of an object , which is give access to used one object property to another object.
 
 
@@ -18,7 +71,7 @@
       //   PRACTICAL USE CASES OF PROTOTYPE :-
 
       //  - for making custom data structure , like linkelist , stack , queue etc.
-      //  - for making reuseable function , which are using in everywhere.
+      //  - for making reusable function , which are using in everywhere.
       //  - for making framework or library.
       //  - for making polyfill.
 
@@ -65,6 +118,7 @@
       // cow.__proto__ = rabbit;
       // // console.log(cow.food)
       // console.log(cow.propert)
+
     </script>
   </body>
 </html>
