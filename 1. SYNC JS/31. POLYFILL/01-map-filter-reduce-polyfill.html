@@ -50,19 +50,32 @@
 
 //03 -> reduce polyfill.
 
-    let arr = [2,7,4,7,3];
+    let arr = [7,8,4,5,6];
 
-    Array.prototype.myReduce = function(cb){
-        let val;
-        for(let i=0; i< this.length; i++){
-
+    Array.prototype.myReduce = function(cb,acc){
+        let initialVal = acc === undefined ? this[0] : acc;
+        for(let i = (acc === undefined ? 1 : 0);i<this.length;i++){
+           initialVal =  cb(initialVal,this[i]);
         }
-        return val;
+        return initialVal;
     }
+   
+    let output = arr.myReduce((acc,curr)=>curr+acc);
+    console.log(output)
 
+   
 
+/*
+ arr = [7,8,4,5,6];
+ acc = 0;
 
+ cb(0,7) => 7
+ cb(7,8) = > 15
+ cb(15,4) => 19
+ cb(19,5) => 24
+ cb(24,6) => 30
 
+*/
 
 
 
