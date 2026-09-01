@@ -24,6 +24,7 @@
 // ---> 4. for making object
 
 let obj = "hello";
-console.log({ ...obj });
+// console.log({ ...obj });
+console.log({...obj})
 
 // --->

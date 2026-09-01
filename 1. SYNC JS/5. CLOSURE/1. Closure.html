@@ -13,20 +13,33 @@
 
 </html>
 <script>
-    const Parent = () => {
-        let a = 10;
-        let b = 20;
-        const child = () => {
-            let c = 30;
-            console.log(a, b, c)
+    // const Parent = () => {
+    //     let a = 10;
+    //     let b = 20;
+    //     const child = () => {
+    //         let c = 30;
+    //         console.log(a, b, c)
 
-            const child1 = () => {
-                let d = 40;
-                console.log(a, b, c, d)
-            }
-            child1();
-        }
-        child();
+    //         const child1 = () => {
+    //             let d = 40;
+    //             console.log(a, b, c, d)
+    //         }
+    //         child1();
+    //     }
+    //     child();
+    // }
+    // Parent();
+
+
+    for(var i=0;i<=5;i++){
+    // (
+        // function(i){
+            setTimeout(function(){
+                console.log(`count till ${i} after ${i}`)
+            },1000 *i);
+        // }
+    // )(i);
     }
-    Parent();
+
+
 </script>

@@ -1,49 +1,65 @@
+// This :- This is a special keyword in js. 
+// The value of this depends on how the function is called
+
+// 1-> (Jab This function me ho tab) ,This keyword non strict mode me undefined ya null ko global object de deta hai(window).
+//     Wahi same yadi strict mode hota hai to undefined de deta hai isi ko This substitution kaha jata hai.
+
+// 2-> Arrow function ka khud ka koi this nahi hota hai, vo apne paent ke refer karta.
+
+// 3-> Normal function me this keyword iss tareeke se decide hota ki function ko kis tareeke 
+//     se call liya ja raha hai.
+
+// 4-> In globally it will return global Object.(window) -> in non-strict mode.
+// console.log(this)
+
 // "use strict"
+// console.log(this)
 
-// function x(){
-//   console.log(this)
-// }
-// window.x();
 
+// # This is mainly depend how it's called.
+// . ke pehle jo bhi likh jayega wahi this banega. 
+
+
+// CASES => 
+
+// 01. Object se call kiya → this = wahi object
+// obj.x();   // this = obj
+// Jo bhi . ke pehle hai, wahi this banega.
+
+
+// 02. Standalone call (bina kisi object ke) → this = global object (non-strict) / undefined (strict)
+// function test(){ console.log(this) }
+// test();   // non-strict: window | strict: undefined
+
+
+// 03. Arrow function → apna this hota hi nahi
+
+// Arrow function kabhi upar wale 2 rules follow nahi karta. Wo bas ek kaam karta hai: jahan likha gaya hai, wahan ka this uठा leta hai (lexical scope). Call kaise hua — arrow function ke liye irrelevant hai.
 
 // const obj = {
-//     a:10,
-//     x:function(){
-//         console.log(this);
-//         console.log(this.a);
-//     }
+//   x: () => console.log(this)  // yahan 'this' = obj nahi, balki jahan ye likha gaya uska this
 // }
-// obj.x();
 
 
-// const student = {
-//   name: "Alok",
-//   printName: function (age,school) {
-//     console.log(this.name + " " + age+ " " + school); // Alok
-//   },
-// };
-// student.printName();
+// 04. new se call kiya → this = naya bana object
+// function Person(name){ this.name = name; }
+// const p = new Person("Rahul");  // this = naya banaya gaya object
 
-// const student2 = {
-//   name: "Kajal",
-// };
-// // student2.printName(); // error
+// 05. call, apply, bind se → this = jo tum manually doge
+// js
+// function test(){ console.log(this) }
+// test.call({name: "Rahul"});   // this = {name: "Rahul"}
 
-// // let data = student.printName.bind(student2);
-// // data();
 
-// student.printName.apply(student2,[18,"deo-murlidhar"])
 
-// function x(){
-//  let name = "Roopesh"
-//  getData = ()=> console.log(this.name);
-// }
-// x.getData();
 
-// let name = "sakhi";
 
-// let obj = {
-//     name : "roopesh",
-//     getName : ()=> console.log(this.name)
-// }
-// obj.getName();
+
+
+
+
+
+
+
+
+
