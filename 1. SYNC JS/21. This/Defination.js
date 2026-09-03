@@ -1,5 +1,23 @@
 // This :- This is a special keyword in js. 
-// The value of this depends on how the function is called
+// The value of this depends on how the function is called and where it's exist.
+
+/**
+ * Implicit Binding :- Implicit binding mean that when we are invocking any function 
+ *                     with any object using of dot(.) notation.
+ * 
+ * Ex:- let obj = {
+ *        name : "Roopesh",
+ *        function getName(){
+ *          console.log(this.name);
+ *        }
+ *      }
+ *      obj.getName() -> That is implicit binding and there this point to obj object.
+ *                     
+ * Explicit Binding :- When we are trying to bind any function with Object using any external
+ *                     method like call,bind or apply.
+ * 
+ * Ex:- If we use any type of call,bind or Apply method.
+ */
 
 // 1-> (Jab This function me ho tab) ,This keyword non strict mode me undefined ya null ko global object de deta hai(window).
 //     Wahi same yadi strict mode hota hai to undefined de deta hai isi ko This substitution kaha jata hai.
@@ -49,6 +67,8 @@
 // js
 // function test(){ console.log(this) }
 // test.call({name: "Rahul"});   // this = {name: "Rahul"}
+
+
 
 
 
